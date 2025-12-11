@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Mehandi Beauty Clinic — Royal Bridal & Salon Services</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <nav class="main-nav">
+    <div class="brand">
+      <img src="images/IMG-20251211-WA0015.jpg" alt="logo" onerror="this.style.display='none'">
+      <div class="brand-text"><strong>Mehandi Beauty Clinic</strong><span>Nawalgarh — Serving Rajasthan's Royalty Since 2006</span></div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#booking">Book</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="contact-cta"><a href="tel:+91 00000 00000">Call: +91 00000 00000</a></div>
+  </nav>
+
+  <header class="hero" id="home">
+    <div class="hero-inner">
+      <h1>Experience Rajasthan's Royal Bridal & Beauty</h1>
+      <p class="lead">Traditional bridal makeup, mehndi, nails & complete salon services by experienced stylists.</p>
+      <div class="hero-cta">
+        <a class="btn primary" href="#booking">Book Appointment</a>
+        <a class="btn secondary" href="#contact">Enquiry</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="why" class="why">
+      <h2>Why Choose Mehandi Beauty Clinic?</h2>
+      <div class="why-grid">
+        <div class="card"><h3>Years of Experience</h3><p>Serving Nawalgarh since 2006 with trusted expertise.</p></div>
+        <div class="card"><h3>Bridal Specialists</h3><p>Complete bridal styling — makeup, hair, jewellery draping, mehndi.</p></div>
+        <div class="card"><h3>Premium Hygiene</h3><p>Highest standards of cleanliness and premium products.</p></div>
+      </div>
+    </section>
+
+    <section id="services" class="services">
+      <h2>Our Services</h2>
+      <div class="services-grid">
+        <div class="service"><h4>Bridal Makeup</h4><p>Full bridal makeup with trial and on-location service.</p></div>
+        <div class="service"><h4>Mehndi</h4><p>Intricate bridal mehndi designs and party mehndi.</p></div>
+        <div class="service"><h4>Nails & Spa</h4><p>Manicure, pedicure, nail art and spa treatments.</p></div>
+        <div class="service"><h4>Hair Styling</h4><p>Traditional and modern hairdo for events and weddings.</p></div>
+      </div>
+    </section>
+
+    <section id="booking" class="booking">
+      <h2>Book Appointment</h2>
+      <form id="bookingForm" class="form">
+        <div class="row"><input name="name" placeholder="Full name" required></div>
+        <div class="row"><input name="phone" placeholder="Phone or WhatsApp" required></div>
+        <div class="row"><input type="date" name="date" required></div>
+        <div class="row"><select name="service">
+          <option>Bridal Makeup</option>
+          <option>Mehndi</option>
+          <option>Nails</option>
+          <option>Hair Styling</option>
+          <option>Full Bridal Package</option>
+        </select></div>
+        <div class="row"><textarea name="notes" placeholder="Notes (event location, timings...)"></textarea></div>
+        <div class="row"><button class="btn primary" type="submit">Request Booking</button></div>
+        <p class="success" id="bkmsg" aria-live="polite"></p>
+      </form>
+      <p class="note">You can also call/WhatsApp: <a href="tel:+91 00000 00000">+91 00000 00000</a></p>
+    </section>
+
+    <section id="gallery" class="gallery">
+      <h2>Gallery — Our Work</h2>
+      <div class="gallery-grid">
+        <figure><img src="images/IMG-20251211-WA0001.jpg" alt="Gallery image"><figcaption></figcaption></figure>\n        <figure><img src="images/IMG-20251211-WA0002.jpg" alt="Gallery image"><figcaption></figcaption></figure>\n        <figure><img src="images/IMG-20251211-WA0003.jpg" alt="Gallery image"><figcaption></figcaption></figure>\n        <figure><img src="images/IMG-20251211-WA0005.jpg" alt="Gallery image"><figcaption></figcaption></figure>\n        <figure><img src="images/IMG-20251211-WA0007.jpg" alt="Gallery image"><figcaption></figcaption></figure>\n        <figure><img src="images/IMG-20251211-WA0008.jpg" alt="Gallery image"><figcaption></figcaption></figure>\n        <figure><img src="images/IMG-20251211-WA0010.jpg" alt="Gallery image"><figcaption></figcaption></figure>\n        <figure><img src="images/IMG-20251211-WA0011.jpg" alt="Gallery image"><figcaption></figcaption></figure>\n        <figure><img src="images/IMG-20251211-WA0012.jpg" alt="Gallery image"><figcaption></figcaption></figure>\n        <figure><img src="images/IMG-20251211-WA0013.jpg" alt="Gallery image"><figcaption></figcaption></figure>\n        <figure><img src="images/IMG-20251211-WA0014.jpg" alt="Gallery image"><figcaption></figcaption></figure>\n        <figure><img src="images/IMG-20251211-WA0015.jpg" alt="Gallery image"><figcaption></figcaption></figure>\n
+      </div>
+    </section>
+
+    <section id="testimonials" class="testimonials">
+      <h2>What Clients Say</h2>
+      <div class="test-grid">
+        <blockquote>"Amazing bridal makeup and timely service — I felt royal."<cite>— Happy Bride</cite></blockquote>
+        <blockquote>"Professional and friendly staff. Highly recommend."<cite>— Client</cite></blockquote>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact & Visit</h2>
+      <div class="contact-inner">
+        <div class="contact-details">
+          <p><strong>{clinic_name}</strong><br>{address}<br>Tel: {phone}<br>Email: {email}</p>
+        </div>
+        <div class="map-placeholder">Map / Salon Locator (placeholder)</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <p>© 2006 - 2025 {clinic_name}, Nawalgarh • Operated by {owner}</p>
+    </div>
+  </footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
